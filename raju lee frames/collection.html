@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Our Collection</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            margin:0;
+            background:#e2dee0;
+            text-align:center;
+        }
+
+        nav{
+            background:black;
+            padding:20px;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:20px;
+            font-size:20px;
+            font-weight:bold;
+        }
+
+        h1{
+            margin:40px;
+            font-size:50px;
+        }
+
+        .gallery{
+            display:flex;
+            flex-wrap:wrap;
+            justify-content:center;
+            gap:30px;
+            padding:30px;
+        }
+
+        .card{
+            background:rgb(241, 239, 241);
+            width:300px;
+            border-radius:15px;
+            overflow:hidden;
+            box-shadow:0 4px 10px rgba(0,0,0,0.2);
+            transition:0.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-10px);
+        }
+
+        .card img{
+            width:100%;
+            height:250px;
+            object-fit:cover;
+        }
+
+        .card h3{
+            padding:15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="collection.html" class="active">Collection</a>
+    <a href="customer reviews.html">Reviews</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<h1>🖼️ Our Frame Collection</h1>
+
+<div class="gallery">
+
+    <div class="card">
+        <img src="frame.1.webp">
+        <h3>Wooden Frame</h3>
+    </div>
+
+    <div class="card">
+        <img src="frame.2.webp">
+        <h3>Wedding Frame</h3>
+    </div>
+
+    <div class="card">
+        <img src="frame.3.jpg">
+        <h3>Premium Frame</h3>
+    </div>
+
+    <div class="card">
+        <img src="frame.4.jpg">
+        <h3>Family Frame</h3>
+    </div>
+
+</div>
+
+</body>
+</html>
